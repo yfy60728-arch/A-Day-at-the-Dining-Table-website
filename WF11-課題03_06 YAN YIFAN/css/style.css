@@ -1,0 +1,93 @@
+@charset "UTF-8";
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", sans-serif;
+  color: #666;
+  line-height: 1.8;
+  background-image: url(../images/bg.png);
+}
+img {
+  max-width: 100%;
+}
+
+.wrapper {
+  width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px #ddd;
+}
+
+.header {
+  width: 920px;
+  
+}
+.header h1 {
+  font-size: 24px;
+  margin: 0;
+  padding: 0;
+  color: #5daad3;
+}
+.header img {
+  
+  display: block;
+}
+
+.contents-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.main-contents {
+  width: 600px;
+}
+.content {
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+.content h2 {
+  font-size: 22px;
+  padding: 10px;
+  border-bottom: 1px dashed #000;
+  border-left: 8px solid #5daad3;
+}
+.content p {
+  font-size: 16px;
+}
+
+.aside-contents {
+  width: 280px;
+  margin-top: 57px;
+}
+.aside-contents h3 {
+  font-size: 18px;
+  margin: 0;
+  padding-bottom: 10px;
+  color: #5daad3;
+  border-bottom: 1px solid #ccc;
+}
+.aside-contents p {
+  font-size: 16px;
+}
+.aside-contents ul {
+  margin-bottom: 30px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  height: 200px;
+  background: #fdd3e4;
+  text-align: center;
+}
+.footer small {
+  color: #fff;
+}
